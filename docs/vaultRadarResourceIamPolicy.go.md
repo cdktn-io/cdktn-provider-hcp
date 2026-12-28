@@ -4,7 +4,9 @@
 
 ### VaultRadarResourceIamPolicy <a name="VaultRadarResourceIamPolicy" id="@cdktn/provider-hcp.vaultRadarResourceIamPolicy.VaultRadarResourceIamPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/vault_radar_resource_iam_policy hcp_vault_radar_resource_iam_policy}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/vault_radar_resource_iam_policy | hcp_vault_radar_resource_iam_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.vaultRadarResourceIamPolicy.VaultRadarResourceIamPolicy.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the VaultRadarResourceIamPolic
 
 The id of the existing VaultRadarResourceIamPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/vault_radar_resource_iam_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/vault_radar_resource_iam_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -890,7 +892,7 @@ PolicyData *string
 
 The policy to apply.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/vault_radar_resource_iam_policy#policy_data VaultRadarResourceIamPolicy#policy_data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/vault_radar_resource_iam_policy#policy_data | VaultRadarResourceIamPolicy#policy_data}
 
 ---
 
@@ -906,7 +908,7 @@ The HCP resource name associated with the Radar resource.
 
 This is the name of the resource in the format `vault-radar/project/<project_id>/scan-target/<scan_target_id>`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/vault_radar_resource_iam_policy#resource_name VaultRadarResourceIamPolicy#resource_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/vault_radar_resource_iam_policy#resource_name | VaultRadarResourceIamPolicy#resource_name}
 
 ---
 

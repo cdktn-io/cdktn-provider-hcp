@@ -4,7 +4,9 @@
 
 ### GroupIamBinding <a name="GroupIamBinding" id="@cdktn/provider-hcp.groupIamBinding.GroupIamBinding"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/group_iam_binding hcp_group_iam_binding}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/group_iam_binding | hcp_group_iam_binding}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.groupIamBinding.GroupIamBinding.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the GroupIamBinding to import.
 
 The id of the existing GroupIamBinding that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/group_iam_binding#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/group_iam_binding#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -903,7 +905,7 @@ public string Name { get; set; }
 
 The group's resource name in format `iam/organization/<organization_id>/group/<group_name>`. The shortened `<group_name>` version can be used for input.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/group_iam_binding#name GroupIamBinding#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/group_iam_binding#name | GroupIamBinding#name}
 
 ---
 
@@ -917,7 +919,7 @@ public string PrincipalId { get; set; }
 
 The principal to bind to the given role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/group_iam_binding#principal_id GroupIamBinding#principal_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/group_iam_binding#principal_id | GroupIamBinding#principal_id}
 
 ---
 
@@ -931,7 +933,7 @@ public string Role { get; set; }
 
 The role name to bind to the given principal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/group_iam_binding#role GroupIamBinding#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/group_iam_binding#role | GroupIamBinding#role}
 
 ---
 

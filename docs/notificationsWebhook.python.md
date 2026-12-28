@@ -4,7 +4,9 @@
 
 ### NotificationsWebhook <a name="NotificationsWebhook" id="@cdktn/provider-hcp.notificationsWebhook.NotificationsWebhook"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook hcp_notifications_webhook}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook | hcp_notifications_webhook}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.notificationsWebhook.NotificationsWebhook.Initializer"></a>
 
@@ -116,7 +118,7 @@ Must be unique amongst siblings in the same scope
 
 The webhook configuration used to deliver event payloads.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#config NotificationsWebhook#config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#config | NotificationsWebhook#config}
 
 ---
 
@@ -126,7 +128,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The webhook's name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#name NotificationsWebhook#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#name | NotificationsWebhook#name}
 
 ---
 
@@ -136,7 +138,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The webhook's description. Descriptions are useful for helping others understand the purpose of the webhook.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#description NotificationsWebhook#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#description | NotificationsWebhook#description}
 
 ---
 
@@ -146,7 +148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Indicates if the webhook should receive payloads for the subscribed events. Defaults to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#enabled NotificationsWebhook#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#enabled | NotificationsWebhook#enabled}
 
 ---
 
@@ -158,7 +160,7 @@ The ID of the project to create the webhook under.
 
 If unspecified, the webhook will be created in the project the provider is configured with.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#project_id NotificationsWebhook#project_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#project_id | NotificationsWebhook#project_id}
 
 ---
 
@@ -168,7 +170,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Set of events to subscribe the webhook to all resources or a specific resource in the project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#subscriptions NotificationsWebhook#subscriptions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#subscriptions | NotificationsWebhook#subscriptions}
 
 ---
 
@@ -614,7 +616,7 @@ The HTTP or HTTPS destination URL that HCP delivers the event payloads to.
 The destination must be able to use the HCP webhook
 [payload](https://developer.hashicorp.com/hcp/docs/hcp/admin/projects/webhooks#webhook-payload).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#url NotificationsWebhook#url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#url | NotificationsWebhook#url}
 
 ---
 
@@ -626,7 +628,7 @@ The arbitrary secret that HCP uses to sign all its webhook requests.
 
 This is a write-only field, it is written once and not visible thereafter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#hmac_key NotificationsWebhook#hmac_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#hmac_key | NotificationsWebhook#hmac_key}
 
 ---
 
@@ -782,7 +784,7 @@ The construct id used in the generated config for the NotificationsWebhook to im
 
 The id of the existing NotificationsWebhook that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1255,7 +1257,7 @@ config: NotificationsWebhookConfigA
 
 The webhook configuration used to deliver event payloads.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#config NotificationsWebhook#config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#config | NotificationsWebhook#config}
 
 ---
 
@@ -1269,7 +1271,7 @@ name: str
 
 The webhook's name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#name NotificationsWebhook#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#name | NotificationsWebhook#name}
 
 ---
 
@@ -1283,7 +1285,7 @@ description: str
 
 The webhook's description. Descriptions are useful for helping others understand the purpose of the webhook.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#description NotificationsWebhook#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#description | NotificationsWebhook#description}
 
 ---
 
@@ -1297,7 +1299,7 @@ enabled: bool | IResolvable
 
 Indicates if the webhook should receive payloads for the subscribed events. Defaults to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#enabled NotificationsWebhook#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#enabled | NotificationsWebhook#enabled}
 
 ---
 
@@ -1313,7 +1315,7 @@ The ID of the project to create the webhook under.
 
 If unspecified, the webhook will be created in the project the provider is configured with.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#project_id NotificationsWebhook#project_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#project_id | NotificationsWebhook#project_id}
 
 ---
 
@@ -1327,7 +1329,7 @@ subscriptions: IResolvable | typing.List[NotificationsWebhookSubscriptions]
 
 Set of events to subscribe the webhook to all resources or a specific resource in the project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#subscriptions NotificationsWebhook#subscriptions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#subscriptions | NotificationsWebhook#subscriptions}
 
 ---
 
@@ -1366,7 +1368,7 @@ The HTTP or HTTPS destination URL that HCP delivers the event payloads to.
 The destination must be able to use the HCP webhook
 [payload](https://developer.hashicorp.com/hcp/docs/hcp/admin/projects/webhooks#webhook-payload).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#url NotificationsWebhook#url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#url | NotificationsWebhook#url}
 
 ---
 
@@ -1382,7 +1384,7 @@ The arbitrary secret that HCP uses to sign all its webhook requests.
 
 This is a write-only field, it is written once and not visible thereafter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#hmac_key NotificationsWebhook#hmac_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#hmac_key | NotificationsWebhook#hmac_key}
 
 ---
 
@@ -1420,7 +1422,7 @@ The information about the events of a webhook subscription.
 
 The service that owns the resource is responsible for maintaining events. Refer to the service's webhook documentation for more information.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#events NotificationsWebhook#events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#events | NotificationsWebhook#events}
 
 ---
 
@@ -1436,7 +1438,7 @@ Refers to the resource the webhook is subscribed to.
 
 If not set, the webhook subscribes to the emitted events listed in events for any resource in the webhook's project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#resource_id NotificationsWebhook#resource_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#resource_id | NotificationsWebhook#resource_id}
 
 ---
 
@@ -1474,7 +1476,7 @@ The list of event actions subscribed for the resource type set as the [source](#
 
 For example, `["create", "update"]`. When the action is '*', it means that the webhook is subscribed to all event actions for the event source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#actions NotificationsWebhook#actions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#actions | NotificationsWebhook#actions}
 
 ---
 
@@ -1490,13 +1492,15 @@ The resource type of the source of the event.
 
 For example, `hashicorp.packer.version`. Event source might not be the same type as the resource that the webhook is subscribed to ([resource_id](#resource_id)) if the event is from a descendant resource. For example, webhooks are subscribed to a `hashicorp.packer.registry` and receive events for descendent resources such as a `hashicorp.packer.version`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#source NotificationsWebhook#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/notifications_webhook#source | NotificationsWebhook#source}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### NotificationsWebhookConfigAOutputReference <a name="NotificationsWebhookConfigAOutputReference" id="@cdktn/provider-hcp.notificationsWebhook.NotificationsWebhookConfigAOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.notificationsWebhook.NotificationsWebhookConfigAOutputReference.Initializer"></a>
 
@@ -1823,6 +1827,8 @@ internal_value: IResolvable | NotificationsWebhookConfigA
 
 ### NotificationsWebhookSubscriptionsEventsList <a name="NotificationsWebhookSubscriptionsEventsList" id="@cdktn/provider-hcp.notificationsWebhook.NotificationsWebhookSubscriptionsEventsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.notificationsWebhook.NotificationsWebhookSubscriptionsEventsList.Initializer"></a>
 
 ```python
@@ -1992,6 +1998,8 @@ internal_value: IResolvable | typing.List[NotificationsWebhookSubscriptionsEvent
 
 
 ### NotificationsWebhookSubscriptionsEventsOutputReference <a name="NotificationsWebhookSubscriptionsEventsOutputReference" id="@cdktn/provider-hcp.notificationsWebhook.NotificationsWebhookSubscriptionsEventsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.notificationsWebhook.NotificationsWebhookSubscriptionsEventsOutputReference.Initializer"></a>
 
@@ -2331,6 +2339,8 @@ internal_value: IResolvable | NotificationsWebhookSubscriptionsEvents
 
 ### NotificationsWebhookSubscriptionsList <a name="NotificationsWebhookSubscriptionsList" id="@cdktn/provider-hcp.notificationsWebhook.NotificationsWebhookSubscriptionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.notificationsWebhook.NotificationsWebhookSubscriptionsList.Initializer"></a>
 
 ```python
@@ -2500,6 +2510,8 @@ internal_value: IResolvable | typing.List[NotificationsWebhookSubscriptions]
 
 
 ### NotificationsWebhookSubscriptionsOutputReference <a name="NotificationsWebhookSubscriptionsOutputReference" id="@cdktn/provider-hcp.notificationsWebhook.NotificationsWebhookSubscriptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.notificationsWebhook.NotificationsWebhookSubscriptionsOutputReference.Initializer"></a>
 

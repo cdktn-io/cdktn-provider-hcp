@@ -4,7 +4,9 @@
 
 ### IamWorkloadIdentityProvider <a name="IamWorkloadIdentityProvider" id="@cdktn/provider-hcp.iamWorkloadIdentityProvider.IamWorkloadIdentityProvider"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/iam_workload_identity_provider hcp_iam_workload_identity_provider}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/iam_workload_identity_provider | hcp_iam_workload_identity_provider}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.iamWorkloadIdentityProvider.IamWorkloadIdentityProvider.Initializer"></a>
 
@@ -571,7 +573,7 @@ The construct id used in the generated config for the IamWorkloadIdentityProvide
 
 The id of the existing IamWorkloadIdentityProvider that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/iam_workload_identity_provider#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/iam_workload_identity_provider#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -950,7 +952,7 @@ AccountId *string
 
 The AWS Account ID that is allowed to exchange workload identities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/iam_workload_identity_provider#account_id IamWorkloadIdentityProvider#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/iam_workload_identity_provider#account_id | IamWorkloadIdentityProvider#account_id}
 
 ---
 
@@ -992,9 +994,9 @@ import "github.com/cdktn-io/cdktn-provider-hcp-go/hcp/v14/iamworkloadidentitypro
 | <code><a href="#@cdktn/provider-hcp.iamWorkloadIdentityProvider.IamWorkloadIdentityProviderConfig.property.conditionalAccess">ConditionalAccess</a></code> | <code>*string</code> | conditional_access is a hashicorp/go-bexpr string that is evaluated when exchanging tokens. |
 | <code><a href="#@cdktn/provider-hcp.iamWorkloadIdentityProvider.IamWorkloadIdentityProviderConfig.property.name">Name</a></code> | <code>*string</code> | The workload identity provider's name. Ideally, this should be descriptive of the workload being federated. |
 | <code><a href="#@cdktn/provider-hcp.iamWorkloadIdentityProvider.IamWorkloadIdentityProviderConfig.property.servicePrincipal">ServicePrincipal</a></code> | <code>*string</code> | The service principal's resource name for which the workload identity provider will be created for. |
-| <code><a href="#@cdktn/provider-hcp.iamWorkloadIdentityProvider.IamWorkloadIdentityProviderConfig.property.aws">Aws</a></code> | <code><a href="#@cdktn/provider-hcp.iamWorkloadIdentityProvider.IamWorkloadIdentityProviderAws">IamWorkloadIdentityProviderAws</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/iam_workload_identity_provider#aws IamWorkloadIdentityProvider#aws}. |
+| <code><a href="#@cdktn/provider-hcp.iamWorkloadIdentityProvider.IamWorkloadIdentityProviderConfig.property.aws">Aws</a></code> | <code><a href="#@cdktn/provider-hcp.iamWorkloadIdentityProvider.IamWorkloadIdentityProviderAws">IamWorkloadIdentityProviderAws</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/iam_workload_identity_provider#aws \| IamWorkloadIdentityProvider#aws}. |
 | <code><a href="#@cdktn/provider-hcp.iamWorkloadIdentityProvider.IamWorkloadIdentityProviderConfig.property.description">Description</a></code> | <code>*string</code> | A description for the workload identity provider. |
-| <code><a href="#@cdktn/provider-hcp.iamWorkloadIdentityProvider.IamWorkloadIdentityProviderConfig.property.oidc">Oidc</a></code> | <code><a href="#@cdktn/provider-hcp.iamWorkloadIdentityProvider.IamWorkloadIdentityProviderOidc">IamWorkloadIdentityProviderOidc</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/iam_workload_identity_provider#oidc IamWorkloadIdentityProvider#oidc}. |
+| <code><a href="#@cdktn/provider-hcp.iamWorkloadIdentityProvider.IamWorkloadIdentityProviderConfig.property.oidc">Oidc</a></code> | <code><a href="#@cdktn/provider-hcp.iamWorkloadIdentityProvider.IamWorkloadIdentityProviderOidc">IamWorkloadIdentityProviderOidc</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/iam_workload_identity_provider#oidc \| IamWorkloadIdentityProvider#oidc}. |
 
 ---
 
@@ -1080,7 +1082,7 @@ conditional_access is a hashicorp/go-bexpr string that is evaluated when exchang
 
 It restricts which upstream identities are allowed to access the service principal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/iam_workload_identity_provider#conditional_access IamWorkloadIdentityProvider#conditional_access}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/iam_workload_identity_provider#conditional_access | IamWorkloadIdentityProvider#conditional_access}
 
 ---
 
@@ -1094,7 +1096,7 @@ Name *string
 
 The workload identity provider's name. Ideally, this should be descriptive of the workload being federated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/iam_workload_identity_provider#name IamWorkloadIdentityProvider#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/iam_workload_identity_provider#name | IamWorkloadIdentityProvider#name}
 
 ---
 
@@ -1110,7 +1112,7 @@ The service principal's resource name for which the workload identity provider w
 
 Only service principals created within a project are allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/iam_workload_identity_provider#service_principal IamWorkloadIdentityProvider#service_principal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/iam_workload_identity_provider#service_principal | IamWorkloadIdentityProvider#service_principal}
 
 ---
 
@@ -1122,7 +1124,7 @@ Aws IamWorkloadIdentityProviderAws
 
 - *Type:* <a href="#@cdktn/provider-hcp.iamWorkloadIdentityProvider.IamWorkloadIdentityProviderAws">IamWorkloadIdentityProviderAws</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/iam_workload_identity_provider#aws IamWorkloadIdentityProvider#aws}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/iam_workload_identity_provider#aws | IamWorkloadIdentityProvider#aws}.
 
 ---
 
@@ -1136,7 +1138,7 @@ Description *string
 
 A description for the workload identity provider.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/iam_workload_identity_provider#description IamWorkloadIdentityProvider#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/iam_workload_identity_provider#description | IamWorkloadIdentityProvider#description}
 
 ---
 
@@ -1148,7 +1150,7 @@ Oidc IamWorkloadIdentityProviderOidc
 
 - *Type:* <a href="#@cdktn/provider-hcp.iamWorkloadIdentityProvider.IamWorkloadIdentityProviderOidc">IamWorkloadIdentityProviderOidc</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/iam_workload_identity_provider#oidc IamWorkloadIdentityProvider#oidc}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/iam_workload_identity_provider#oidc | IamWorkloadIdentityProvider#oidc}.
 
 ---
 
@@ -1184,7 +1186,7 @@ IssuerUri *string
 
 The URL of the OIDC Issuer that is allowed to exchange workload identities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/iam_workload_identity_provider#issuer_uri IamWorkloadIdentityProvider#issuer_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/iam_workload_identity_provider#issuer_uri | IamWorkloadIdentityProvider#issuer_uri}
 
 ---
 
@@ -1200,13 +1202,15 @@ allowed_audiences is the set of audiences set on the access token that are allow
 
 The access token must have an audience that is contained in this set. If no audience is set, the default allowed audience will be the resource name of the WorkloadIdentityProvider.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/iam_workload_identity_provider#allowed_audiences IamWorkloadIdentityProvider#allowed_audiences}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/iam_workload_identity_provider#allowed_audiences | IamWorkloadIdentityProvider#allowed_audiences}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IamWorkloadIdentityProviderAwsOutputReference <a name="IamWorkloadIdentityProviderAwsOutputReference" id="@cdktn/provider-hcp.iamWorkloadIdentityProvider.IamWorkloadIdentityProviderAwsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.iamWorkloadIdentityProvider.IamWorkloadIdentityProviderAwsOutputReference.Initializer"></a>
 
@@ -1478,6 +1482,8 @@ func InternalValue() interface{}
 
 
 ### IamWorkloadIdentityProviderOidcOutputReference <a name="IamWorkloadIdentityProviderOidcOutputReference" id="@cdktn/provider-hcp.iamWorkloadIdentityProvider.IamWorkloadIdentityProviderOidcOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.iamWorkloadIdentityProvider.IamWorkloadIdentityProviderOidcOutputReference.Initializer"></a>
 

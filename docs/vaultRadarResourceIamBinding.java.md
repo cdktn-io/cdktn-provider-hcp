@@ -4,7 +4,9 @@
 
 ### VaultRadarResourceIamBinding <a name="VaultRadarResourceIamBinding" id="@cdktn/provider-hcp.vaultRadarResourceIamBinding.VaultRadarResourceIamBinding"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/vault_radar_resource_iam_binding hcp_vault_radar_resource_iam_binding}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/vault_radar_resource_iam_binding | hcp_vault_radar_resource_iam_binding}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.vaultRadarResourceIamBinding.VaultRadarResourceIamBinding.Initializer"></a>
 
@@ -108,7 +110,7 @@ Must be unique amongst siblings in the same scope
 
 The principal to bind to the given role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/vault_radar_resource_iam_binding#principal_id VaultRadarResourceIamBinding#principal_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/vault_radar_resource_iam_binding#principal_id | VaultRadarResourceIamBinding#principal_id}
 
 ---
 
@@ -120,7 +122,7 @@ The HCP resource name associated with the Radar resource.
 
 This is the name of the resource in the format `vault-radar/project/<project_id>/scan-target/<scan_target_id>`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/vault_radar_resource_iam_binding#resource_name VaultRadarResourceIamBinding#resource_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/vault_radar_resource_iam_binding#resource_name | VaultRadarResourceIamBinding#resource_name}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The role name to bind to the given principal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/vault_radar_resource_iam_binding#role VaultRadarResourceIamBinding#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/vault_radar_resource_iam_binding#role | VaultRadarResourceIamBinding#role}
 
 ---
 
@@ -614,7 +616,7 @@ The construct id used in the generated config for the VaultRadarResourceIamBindi
 
 The id of the existing VaultRadarResourceIamBinding that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/vault_radar_resource_iam_binding#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/vault_radar_resource_iam_binding#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -993,7 +995,7 @@ public java.lang.String getPrincipalId();
 
 The principal to bind to the given role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/vault_radar_resource_iam_binding#principal_id VaultRadarResourceIamBinding#principal_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/vault_radar_resource_iam_binding#principal_id | VaultRadarResourceIamBinding#principal_id}
 
 ---
 
@@ -1009,7 +1011,7 @@ The HCP resource name associated with the Radar resource.
 
 This is the name of the resource in the format `vault-radar/project/<project_id>/scan-target/<scan_target_id>`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/vault_radar_resource_iam_binding#resource_name VaultRadarResourceIamBinding#resource_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/vault_radar_resource_iam_binding#resource_name | VaultRadarResourceIamBinding#resource_name}
 
 ---
 
@@ -1023,7 +1025,7 @@ public java.lang.String getRole();
 
 The role name to bind to the given principal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/vault_radar_resource_iam_binding#role VaultRadarResourceIamBinding#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/vault_radar_resource_iam_binding#role | VaultRadarResourceIamBinding#role}
 
 ---
 

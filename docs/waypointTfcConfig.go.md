@@ -4,7 +4,9 @@
 
 ### WaypointTfcConfig <a name="WaypointTfcConfig" id="@cdktn/provider-hcp.waypointTfcConfig.WaypointTfcConfig"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_tfc_config hcp_waypoint_tfc_config}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_tfc_config | hcp_waypoint_tfc_config}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.waypointTfcConfig.WaypointTfcConfig.Initializer"></a>
 
@@ -531,7 +533,7 @@ The construct id used in the generated config for the WaypointTfcConfig to impor
 
 The id of the existing WaypointTfcConfig that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_tfc_config#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_tfc_config#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -921,7 +923,7 @@ TfcOrgName *string
 
 The Terraform Cloud Organization with which the token is associated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_tfc_config#tfc_org_name WaypointTfcConfig#tfc_org_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_tfc_config#tfc_org_name | WaypointTfcConfig#tfc_org_name}
 
 ---
 
@@ -935,7 +937,7 @@ Token *string
 
 Terraform Cloud team token. The token must include permissions to manage workspaces and applications.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_tfc_config#token WaypointTfcConfig#token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_tfc_config#token | WaypointTfcConfig#token}
 
 ---
 
@@ -949,7 +951,7 @@ ProjectId *string
 
 Waypoint Project ID to associate with the TFC config.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_tfc_config#project_id WaypointTfcConfig#project_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_tfc_config#project_id | WaypointTfcConfig#project_id}
 
 ---
 

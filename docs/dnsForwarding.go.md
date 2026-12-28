@@ -4,7 +4,9 @@
 
 ### DnsForwarding <a name="DnsForwarding" id="@cdktn/provider-hcp.dnsForwarding.DnsForwarding"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding hcp_dns_forwarding}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding | hcp_dns_forwarding}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.dnsForwarding.DnsForwarding.Initializer"></a>
 
@@ -571,7 +573,7 @@ The construct id used in the generated config for the DnsForwarding to import.
 
 The id of the existing DnsForwarding that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1017,7 +1019,7 @@ import "github.com/cdktn-io/cdktn-provider-hcp-go/hcp/v14/dnsforwarding"
 | <code><a href="#@cdktn/provider-hcp.dnsForwarding.DnsForwardingConfig.property.forwardingRule">ForwardingRule</a></code> | <code><a href="#@cdktn/provider-hcp.dnsForwarding.DnsForwardingForwardingRule">DnsForwardingForwardingRule</a></code> | forwarding_rule block. |
 | <code><a href="#@cdktn/provider-hcp.dnsForwarding.DnsForwardingConfig.property.hvnId">HvnId</a></code> | <code>*string</code> | The ID of the HVN that this DNS forwarding belongs to. |
 | <code><a href="#@cdktn/provider-hcp.dnsForwarding.DnsForwardingConfig.property.peeringId">PeeringId</a></code> | <code>*string</code> | The ID of the peering connection for DNS forwarding. |
-| <code><a href="#@cdktn/provider-hcp.dnsForwarding.DnsForwardingConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#id DnsForwarding#id}. |
+| <code><a href="#@cdktn/provider-hcp.dnsForwarding.DnsForwardingConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#id \| DnsForwarding#id}. |
 | <code><a href="#@cdktn/provider-hcp.dnsForwarding.DnsForwardingConfig.property.projectId">ProjectId</a></code> | <code>*string</code> | The ID of the HCP project where the DNS forwarding is located. |
 | <code><a href="#@cdktn/provider-hcp.dnsForwarding.DnsForwardingConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-hcp.dnsForwarding.DnsForwardingTimeouts">DnsForwardingTimeouts</a></code> | timeouts block. |
 
@@ -1103,7 +1105,7 @@ ConnectionType *string
 
 The connection type for DNS forwarding.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#connection_type DnsForwarding#connection_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#connection_type | DnsForwarding#connection_type}
 
 ---
 
@@ -1117,7 +1119,7 @@ DnsForwardingId *string
 
 The ID of the DNS forwarding configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#dns_forwarding_id DnsForwarding#dns_forwarding_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#dns_forwarding_id | DnsForwarding#dns_forwarding_id}
 
 ---
 
@@ -1131,7 +1133,7 @@ ForwardingRule DnsForwardingForwardingRule
 
 forwarding_rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#forwarding_rule DnsForwarding#forwarding_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#forwarding_rule | DnsForwarding#forwarding_rule}
 
 ---
 
@@ -1145,7 +1147,7 @@ HvnId *string
 
 The ID of the HVN that this DNS forwarding belongs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#hvn_id DnsForwarding#hvn_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#hvn_id | DnsForwarding#hvn_id}
 
 ---
 
@@ -1159,7 +1161,7 @@ PeeringId *string
 
 The ID of the peering connection for DNS forwarding.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#peering_id DnsForwarding#peering_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#peering_id | DnsForwarding#peering_id}
 
 ---
 
@@ -1171,7 +1173,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#id DnsForwarding#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#id | DnsForwarding#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1191,7 +1193,7 @@ The ID of the HCP project where the DNS forwarding is located.
 If not specified, the project specified in the HCP Provider config block will be used, if configured.
 If a project is not configured in the HCP Provider config block, the oldest project in the organization will be used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#project_id DnsForwarding#project_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#project_id | DnsForwarding#project_id}
 
 ---
 
@@ -1205,7 +1207,7 @@ Timeouts DnsForwardingTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#timeouts DnsForwarding#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#timeouts | DnsForwarding#timeouts}
 
 ---
 
@@ -1243,7 +1245,7 @@ DomainName *string
 
 The domain name for DNS forwarding.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#domain_name DnsForwarding#domain_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#domain_name | DnsForwarding#domain_name}
 
 ---
 
@@ -1257,7 +1259,7 @@ InboundEndpointIps *[]*string
 
 The list of inbound endpoint IP addresses.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#inbound_endpoint_ips DnsForwarding#inbound_endpoint_ips}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#inbound_endpoint_ips | DnsForwarding#inbound_endpoint_ips}
 
 ---
 
@@ -1271,7 +1273,7 @@ RuleId *string
 
 The ID of the forwarding rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#rule_id DnsForwarding#rule_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#rule_id | DnsForwarding#rule_id}
 
 ---
 
@@ -1294,10 +1296,10 @@ import "github.com/cdktn-io/cdktn-provider-hcp-go/hcp/v14/dnsforwarding"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-hcp.dnsForwarding.DnsForwardingTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#create DnsForwarding#create}. |
-| <code><a href="#@cdktn/provider-hcp.dnsForwarding.DnsForwardingTimeouts.property.default">Default</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#default DnsForwarding#default}. |
-| <code><a href="#@cdktn/provider-hcp.dnsForwarding.DnsForwardingTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#delete DnsForwarding#delete}. |
-| <code><a href="#@cdktn/provider-hcp.dnsForwarding.DnsForwardingTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#read DnsForwarding#read}. |
+| <code><a href="#@cdktn/provider-hcp.dnsForwarding.DnsForwardingTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#create \| DnsForwarding#create}. |
+| <code><a href="#@cdktn/provider-hcp.dnsForwarding.DnsForwardingTimeouts.property.default">Default</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#default \| DnsForwarding#default}. |
+| <code><a href="#@cdktn/provider-hcp.dnsForwarding.DnsForwardingTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#delete \| DnsForwarding#delete}. |
+| <code><a href="#@cdktn/provider-hcp.dnsForwarding.DnsForwardingTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#read \| DnsForwarding#read}. |
 
 ---
 
@@ -1309,7 +1311,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#create DnsForwarding#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#create | DnsForwarding#create}.
 
 ---
 
@@ -1321,7 +1323,7 @@ Default *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#default DnsForwarding#default}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#default | DnsForwarding#default}.
 
 ---
 
@@ -1333,7 +1335,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#delete DnsForwarding#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#delete | DnsForwarding#delete}.
 
 ---
 
@@ -1345,13 +1347,15 @@ Read *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#read DnsForwarding#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/dns_forwarding#read | DnsForwarding#read}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DnsForwardingForwardingRuleOutputReference <a name="DnsForwardingForwardingRuleOutputReference" id="@cdktn/provider-hcp.dnsForwarding.DnsForwardingForwardingRuleOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.dnsForwarding.DnsForwardingForwardingRuleOutputReference.Initializer"></a>
 
@@ -1667,6 +1671,8 @@ func InternalValue() DnsForwardingForwardingRule
 
 
 ### DnsForwardingTimeoutsOutputReference <a name="DnsForwardingTimeoutsOutputReference" id="@cdktn/provider-hcp.dnsForwarding.DnsForwardingTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.dnsForwarding.DnsForwardingTimeoutsOutputReference.Initializer"></a>
 

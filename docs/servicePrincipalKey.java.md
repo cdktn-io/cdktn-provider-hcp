@@ -4,7 +4,9 @@
 
 ### ServicePrincipalKey <a name="ServicePrincipalKey" id="@cdktn/provider-hcp.servicePrincipalKey.ServicePrincipalKey"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/service_principal_key hcp_service_principal_key}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/service_principal_key | hcp_service_principal_key}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.servicePrincipalKey.ServicePrincipalKey.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 The service principal's resource name for which a key should be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/service_principal_key#service_principal ServicePrincipalKey#service_principal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/service_principal_key#service_principal | ServicePrincipalKey#service_principal}
 
 ---
 
@@ -118,7 +120,7 @@ A map of arbitrary string key/value pairs that will force recreation of the key 
 
 Changing this forces a new resource to be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/service_principal_key#rotate_triggers ServicePrincipalKey#rotate_triggers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/service_principal_key#rotate_triggers | ServicePrincipalKey#rotate_triggers}
 
 ---
 
@@ -609,7 +611,7 @@ The construct id used in the generated config for the ServicePrincipalKey to imp
 
 The id of the existing ServicePrincipalKey that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/service_principal_key#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/service_principal_key#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -997,7 +999,7 @@ public java.lang.String getServicePrincipal();
 
 The service principal's resource name for which a key should be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/service_principal_key#service_principal ServicePrincipalKey#service_principal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/service_principal_key#service_principal | ServicePrincipalKey#service_principal}
 
 ---
 
@@ -1013,7 +1015,7 @@ A map of arbitrary string key/value pairs that will force recreation of the key 
 
 Changing this forces a new resource to be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/service_principal_key#rotate_triggers ServicePrincipalKey#rotate_triggers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/service_principal_key#rotate_triggers | ServicePrincipalKey#rotate_triggers}
 
 ---
 

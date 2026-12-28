@@ -4,7 +4,9 @@
 
 ### DataHcpOrganization <a name="DataHcpOrganization" id="@cdktn/provider-hcp.dataHcpOrganization.DataHcpOrganization"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/organization hcp_organization}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/organization | hcp_organization}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.dataHcpOrganization.DataHcpOrganization.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataHcpOrganization to imp
 
 The id of the existing DataHcpOrganization that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/organization#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/organization#import | import section} in the documentation of this resource for the id to use
 
 ---
 
