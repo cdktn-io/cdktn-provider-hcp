@@ -4,7 +4,9 @@
 
 ### Group <a name="Group" id="@cdktn/provider-hcp.group.Group"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/group hcp_group}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/group | hcp_group}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.group.Group.Initializer"></a>
 
@@ -531,7 +533,7 @@ The construct id used in the generated config for the Group to import.
 
 The id of the existing Group that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/group#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/group#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -898,7 +900,7 @@ public readonly displayName: string;
 
 The group's display_name - maximum length of 50 characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/group#display_name Group#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/group#display_name | Group#display_name}
 
 ---
 
@@ -912,7 +914,7 @@ public readonly description: string;
 
 The group's description - maximum length of 300 characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/group#description Group#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/group#description | Group#description}
 
 ---
 

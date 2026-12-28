@@ -4,7 +4,9 @@
 
 ### PackerBucketIamBinding <a name="PackerBucketIamBinding" id="@cdktn/provider-hcp.packerBucketIamBinding.PackerBucketIamBinding"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_bucket_iam_binding hcp_packer_bucket_iam_binding}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_bucket_iam_binding | hcp_packer_bucket_iam_binding}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.packerBucketIamBinding.PackerBucketIamBinding.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the PackerBucketIamBinding to 
 
 The id of the existing PackerBucketIamBinding that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_bucket_iam_binding#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_bucket_iam_binding#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -903,7 +905,7 @@ PrincipalId *string
 
 The principal to bind to the given role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_bucket_iam_binding#principal_id PackerBucketIamBinding#principal_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_bucket_iam_binding#principal_id | PackerBucketIamBinding#principal_id}
 
 ---
 
@@ -917,7 +919,7 @@ ResourceName *string
 
 The bucket's resource name in the format packer/project/<project ID>/bucket/<bucket name>.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_bucket_iam_binding#resource_name PackerBucketIamBinding#resource_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_bucket_iam_binding#resource_name | PackerBucketIamBinding#resource_name}
 
 ---
 
@@ -931,7 +933,7 @@ Role *string
 
 The role name to bind to the given principal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_bucket_iam_binding#role PackerBucketIamBinding#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_bucket_iam_binding#role | PackerBucketIamBinding#role}
 
 ---
 

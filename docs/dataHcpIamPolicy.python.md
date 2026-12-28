@@ -4,7 +4,9 @@
 
 ### DataHcpIamPolicy <a name="DataHcpIamPolicy" id="@cdktn/provider-hcp.dataHcpIamPolicy.DataHcpIamPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/iam_policy hcp_iam_policy}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/iam_policy | hcp_iam_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.dataHcpIamPolicy.DataHcpIamPolicy.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 A binding associates a set of principals to a role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/iam_policy#bindings DataHcpIamPolicy#bindings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/iam_policy#bindings | DataHcpIamPolicy#bindings}
 
 ---
 
@@ -543,7 +545,7 @@ The construct id used in the generated config for the DataHcpIamPolicy to import
 
 The id of the existing DataHcpIamPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/iam_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/iam_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -781,7 +783,7 @@ principals: typing.List[str]
 
 The set of principals to bind to the given role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/iam_policy#principals DataHcpIamPolicy#principals}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/iam_policy#principals | DataHcpIamPolicy#principals}
 
 ---
 
@@ -795,7 +797,7 @@ role: str
 
 The role name to bind to the given principals.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/iam_policy#role DataHcpIamPolicy#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/iam_policy#role | DataHcpIamPolicy#role}
 
 ---
 
@@ -913,13 +915,15 @@ bindings: IResolvable | typing.List[DataHcpIamPolicyBindings]
 
 A binding associates a set of principals to a role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/iam_policy#bindings DataHcpIamPolicy#bindings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/iam_policy#bindings | DataHcpIamPolicy#bindings}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataHcpIamPolicyBindingsList <a name="DataHcpIamPolicyBindingsList" id="@cdktn/provider-hcp.dataHcpIamPolicy.DataHcpIamPolicyBindingsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.dataHcpIamPolicy.DataHcpIamPolicyBindingsList.Initializer"></a>
 
@@ -1090,6 +1094,8 @@ internal_value: IResolvable | typing.List[DataHcpIamPolicyBindings]
 
 
 ### DataHcpIamPolicyBindingsOutputReference <a name="DataHcpIamPolicyBindingsOutputReference" id="@cdktn/provider-hcp.dataHcpIamPolicy.DataHcpIamPolicyBindingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.dataHcpIamPolicy.DataHcpIamPolicyBindingsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### PackerRunTask <a name="PackerRunTask" id="@cdktn/provider-hcp.packerRunTask.PackerRunTask"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_run_task hcp_packer_run_task}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_run_task | hcp_packer_run_task}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.packerRunTask.PackerRunTask.Initializer"></a>
 
@@ -565,7 +567,7 @@ The construct id used in the generated config for the PackerRunTask to import.
 
 The id of the existing PackerRunTask that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_run_task#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_run_task#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -914,7 +916,7 @@ new PackerRunTaskConfig {
 | <code><a href="#@cdktn/provider-hcp.packerRunTask.PackerRunTaskConfig.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-hcp.packerRunTask.PackerRunTaskConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-hcp.packerRunTask.PackerRunTaskConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-hcp.packerRunTask.PackerRunTaskConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_run_task#id PackerRunTask#id}. |
+| <code><a href="#@cdktn/provider-hcp.packerRunTask.PackerRunTaskConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_run_task#id \| PackerRunTask#id}. |
 | <code><a href="#@cdktn/provider-hcp.packerRunTask.PackerRunTaskConfig.property.projectId">ProjectId</a></code> | <code>string</code> | The ID of the HCP project where the HCP Packer Registry is located. |
 | <code><a href="#@cdktn/provider-hcp.packerRunTask.PackerRunTaskConfig.property.regenerateHmac">RegenerateHmac</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | If true, the HMAC Key (`hmac_key`) will be regenerated during `terraform apply`. |
 | <code><a href="#@cdktn/provider-hcp.packerRunTask.PackerRunTaskConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-hcp.packerRunTask.PackerRunTaskTimeouts">PackerRunTaskTimeouts</a></code> | timeouts block. |
@@ -999,7 +1001,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_run_task#id PackerRunTask#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_run_task#id | PackerRunTask#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1019,7 +1021,7 @@ The ID of the HCP project where the HCP Packer Registry is located.
 If not specified, the project specified in the HCP Provider config block will be used, if configured.
 If a project is not configured in the HCP Provider config block, the oldest project in the organization will be used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_run_task#project_id PackerRunTask#project_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_run_task#project_id | PackerRunTask#project_id}
 
 ---
 
@@ -1035,7 +1037,7 @@ If true, the HMAC Key (`hmac_key`) will be regenerated during `terraform apply`.
 
 While set to true, the key will be regenerated on every `terraform apply` until `regenerate_hmac` is set to false or removed from the config.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_run_task#regenerate_hmac PackerRunTask#regenerate_hmac}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_run_task#regenerate_hmac | PackerRunTask#regenerate_hmac}
 
 ---
 
@@ -1049,7 +1051,7 @@ public PackerRunTaskTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_run_task#timeouts PackerRunTask#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_run_task#timeouts | PackerRunTask#timeouts}
 
 ---
 
@@ -1072,10 +1074,10 @@ new PackerRunTaskTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-hcp.packerRunTask.PackerRunTaskTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_run_task#create PackerRunTask#create}. |
-| <code><a href="#@cdktn/provider-hcp.packerRunTask.PackerRunTaskTimeouts.property.default">Default</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_run_task#default PackerRunTask#default}. |
-| <code><a href="#@cdktn/provider-hcp.packerRunTask.PackerRunTaskTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_run_task#delete PackerRunTask#delete}. |
-| <code><a href="#@cdktn/provider-hcp.packerRunTask.PackerRunTaskTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_run_task#update PackerRunTask#update}. |
+| <code><a href="#@cdktn/provider-hcp.packerRunTask.PackerRunTaskTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_run_task#create \| PackerRunTask#create}. |
+| <code><a href="#@cdktn/provider-hcp.packerRunTask.PackerRunTaskTimeouts.property.default">Default</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_run_task#default \| PackerRunTask#default}. |
+| <code><a href="#@cdktn/provider-hcp.packerRunTask.PackerRunTaskTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_run_task#delete \| PackerRunTask#delete}. |
+| <code><a href="#@cdktn/provider-hcp.packerRunTask.PackerRunTaskTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_run_task#update \| PackerRunTask#update}. |
 
 ---
 
@@ -1087,7 +1089,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_run_task#create PackerRunTask#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_run_task#create | PackerRunTask#create}.
 
 ---
 
@@ -1099,7 +1101,7 @@ public string Default { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_run_task#default PackerRunTask#default}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_run_task#default | PackerRunTask#default}.
 
 ---
 
@@ -1111,7 +1113,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_run_task#delete PackerRunTask#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_run_task#delete | PackerRunTask#delete}.
 
 ---
 
@@ -1123,13 +1125,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_run_task#update PackerRunTask#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/packer_run_task#update | PackerRunTask#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### PackerRunTaskTimeoutsOutputReference <a name="PackerRunTaskTimeoutsOutputReference" id="@cdktn/provider-hcp.packerRunTask.PackerRunTaskTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.packerRunTask.PackerRunTaskTimeoutsOutputReference.Initializer"></a>
 

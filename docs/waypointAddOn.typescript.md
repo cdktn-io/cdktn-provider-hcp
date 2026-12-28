@@ -4,7 +4,9 @@
 
 ### WaypointAddOn <a name="WaypointAddOn" id="@cdktn/provider-hcp.waypointAddOn.WaypointAddOn"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_add_on hcp_waypoint_add_on}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_add_on | hcp_waypoint_add_on}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.waypointAddOn.WaypointAddOn.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the WaypointAddOn to import.
 
 The id of the existing WaypointAddOn that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_add_on#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_add_on#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1018,7 +1020,7 @@ public readonly name: string;
 
 Variable name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_add_on#name WaypointAddOn#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_add_on#name | WaypointAddOn#name}
 
 ---
 
@@ -1032,7 +1034,7 @@ public readonly value: string;
 
 Variable value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_add_on#value WaypointAddOn#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_add_on#value | WaypointAddOn#value}
 
 ---
 
@@ -1046,7 +1048,7 @@ public readonly variableType: string;
 
 Variable type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_add_on#variable_type WaypointAddOn#variable_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_add_on#variable_type | WaypointAddOn#variable_type}
 
 ---
 
@@ -1080,7 +1082,7 @@ public readonly name: string;
 
 Variable name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_add_on#name WaypointAddOn#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_add_on#name | WaypointAddOn#name}
 
 ---
 
@@ -1094,7 +1096,7 @@ public readonly value: string;
 
 Variable value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_add_on#value WaypointAddOn#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_add_on#value | WaypointAddOn#value}
 
 ---
 
@@ -1108,7 +1110,7 @@ public readonly variableType: string;
 
 Variable type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_add_on#variable_type WaypointAddOn#variable_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_add_on#variable_type | WaypointAddOn#variable_type}
 
 ---
 
@@ -1221,7 +1223,7 @@ public readonly applicationId: string;
 
 The ID of the Application that this Add-on is created for.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_add_on#application_id WaypointAddOn#application_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_add_on#application_id | WaypointAddOn#application_id}
 
 ---
 
@@ -1235,7 +1237,7 @@ public readonly definitionId: string;
 
 The ID of the Add-on Definition that this Add-on is created from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_add_on#definition_id WaypointAddOn#definition_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_add_on#definition_id | WaypointAddOn#definition_id}
 
 ---
 
@@ -1249,7 +1251,7 @@ public readonly name: string;
 
 The name of the Add-on.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_add_on#name WaypointAddOn#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_add_on#name | WaypointAddOn#name}
 
 ---
 
@@ -1263,7 +1265,7 @@ public readonly addOnInputVariables: IResolvable | WaypointAddOnAddOnInputVariab
 
 Input variables set for the add-on.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_add_on#add_on_input_variables WaypointAddOn#add_on_input_variables}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_add_on#add_on_input_variables | WaypointAddOn#add_on_input_variables}
 
 ---
 
@@ -1277,7 +1279,7 @@ public readonly projectId: string;
 
 The ID of the HCP project where the Waypoint AddOn is located.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_add_on#project_id WaypointAddOn#project_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/resources/waypoint_add_on#project_id | WaypointAddOn#project_id}
 
 ---
 
@@ -1295,6 +1297,8 @@ const waypointAddOnOutputValues: waypointAddOn.WaypointAddOnOutputValues = { ...
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### WaypointAddOnAddOnDefinitionInputVariablesList <a name="WaypointAddOnAddOnDefinitionInputVariablesList" id="@cdktn/provider-hcp.waypointAddOn.WaypointAddOnAddOnDefinitionInputVariablesList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.waypointAddOn.WaypointAddOnAddOnDefinitionInputVariablesList.Initializer"></a>
 
@@ -1455,6 +1459,8 @@ public readonly internalValue: IResolvable | WaypointAddOnAddOnDefinitionInputVa
 
 
 ### WaypointAddOnAddOnDefinitionInputVariablesOutputReference <a name="WaypointAddOnAddOnDefinitionInputVariablesOutputReference" id="@cdktn/provider-hcp.waypointAddOn.WaypointAddOnAddOnDefinitionInputVariablesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.waypointAddOn.WaypointAddOnAddOnDefinitionInputVariablesOutputReference.Initializer"></a>
 
@@ -1796,6 +1802,8 @@ public readonly internalValue: WaypointAddOnAddOnDefinitionInputVariables;
 
 ### WaypointAddOnAddOnInputVariablesList <a name="WaypointAddOnAddOnInputVariablesList" id="@cdktn/provider-hcp.waypointAddOn.WaypointAddOnAddOnInputVariablesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.waypointAddOn.WaypointAddOnAddOnInputVariablesList.Initializer"></a>
 
 ```typescript
@@ -1955,6 +1963,8 @@ public readonly internalValue: IResolvable | WaypointAddOnAddOnInputVariables[];
 
 
 ### WaypointAddOnAddOnInputVariablesOutputReference <a name="WaypointAddOnAddOnInputVariablesOutputReference" id="@cdktn/provider-hcp.waypointAddOn.WaypointAddOnAddOnInputVariablesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.waypointAddOn.WaypointAddOnAddOnInputVariablesOutputReference.Initializer"></a>
 
@@ -2289,6 +2299,8 @@ public readonly internalValue: IResolvable | WaypointAddOnAddOnInputVariables;
 
 ### WaypointAddOnOutputValuesList <a name="WaypointAddOnOutputValuesList" id="@cdktn/provider-hcp.waypointAddOn.WaypointAddOnOutputValuesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.waypointAddOn.WaypointAddOnOutputValuesList.Initializer"></a>
 
 ```typescript
@@ -2437,6 +2449,8 @@ public readonly fqn: string;
 
 
 ### WaypointAddOnOutputValuesOutputReference <a name="WaypointAddOnOutputValuesOutputReference" id="@cdktn/provider-hcp.waypointAddOn.WaypointAddOnOutputValuesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.waypointAddOn.WaypointAddOnOutputValuesOutputReference.Initializer"></a>
 

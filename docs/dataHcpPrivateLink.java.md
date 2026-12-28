@@ -4,7 +4,9 @@
 
 ### DataHcpPrivateLink <a name="DataHcpPrivateLink" id="@cdktn/provider-hcp.dataHcpPrivateLink.DataHcpPrivateLink"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link hcp_private_link}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link | hcp_private_link}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.dataHcpPrivateLink.DataHcpPrivateLink.Initializer"></a>
 
@@ -40,7 +42,7 @@ DataHcpPrivateLink.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-hcp.dataHcpPrivateLink.DataHcpPrivateLink.Initializer.parameter.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
 | <code><a href="#@cdktn/provider-hcp.dataHcpPrivateLink.DataHcpPrivateLink.Initializer.parameter.hvnId">hvnId</a></code> | <code>java.lang.String</code> | The ID of the HVN associated with the private link. |
 | <code><a href="#@cdktn/provider-hcp.dataHcpPrivateLink.DataHcpPrivateLink.Initializer.parameter.privateLinkId">privateLinkId</a></code> | <code>java.lang.String</code> | The ID of the private link. |
-| <code><a href="#@cdktn/provider-hcp.dataHcpPrivateLink.DataHcpPrivateLink.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link#id DataHcpPrivateLink#id}. |
+| <code><a href="#@cdktn/provider-hcp.dataHcpPrivateLink.DataHcpPrivateLink.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link#id \| DataHcpPrivateLink#id}. |
 | <code><a href="#@cdktn/provider-hcp.dataHcpPrivateLink.DataHcpPrivateLink.Initializer.parameter.projectId">projectId</a></code> | <code>java.lang.String</code> | The ID of the HCP project where the private link is located. |
 | <code><a href="#@cdktn/provider-hcp.dataHcpPrivateLink.DataHcpPrivateLink.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-hcp.dataHcpPrivateLink.DataHcpPrivateLinkTimeouts">DataHcpPrivateLinkTimeouts</a></code> | timeouts block. |
 
@@ -112,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 The ID of the HVN associated with the private link.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link#hvn_id DataHcpPrivateLink#hvn_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link#hvn_id | DataHcpPrivateLink#hvn_id}
 
 ---
 
@@ -122,7 +124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ID of the private link.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link#private_link_id DataHcpPrivateLink#private_link_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link#private_link_id | DataHcpPrivateLink#private_link_id}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link#id DataHcpPrivateLink#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link#id | DataHcpPrivateLink#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -145,7 +147,7 @@ The ID of the HCP project where the private link is located.
 
 If not specified, the project configured in the provider is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link#project_id DataHcpPrivateLink#project_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link#project_id | DataHcpPrivateLink#project_id}
 
 ---
 
@@ -155,7 +157,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link#timeouts DataHcpPrivateLink#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link#timeouts | DataHcpPrivateLink#timeouts}
 
 ---
 
@@ -569,7 +571,7 @@ The construct id used in the generated config for the DataHcpPrivateLink to impo
 
 The id of the existing DataHcpPrivateLink that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1009,7 +1011,7 @@ DataHcpPrivateLinkConfig.builder()
 | <code><a href="#@cdktn/provider-hcp.dataHcpPrivateLink.DataHcpPrivateLinkConfig.property.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
 | <code><a href="#@cdktn/provider-hcp.dataHcpPrivateLink.DataHcpPrivateLinkConfig.property.hvnId">hvnId</a></code> | <code>java.lang.String</code> | The ID of the HVN associated with the private link. |
 | <code><a href="#@cdktn/provider-hcp.dataHcpPrivateLink.DataHcpPrivateLinkConfig.property.privateLinkId">privateLinkId</a></code> | <code>java.lang.String</code> | The ID of the private link. |
-| <code><a href="#@cdktn/provider-hcp.dataHcpPrivateLink.DataHcpPrivateLinkConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link#id DataHcpPrivateLink#id}. |
+| <code><a href="#@cdktn/provider-hcp.dataHcpPrivateLink.DataHcpPrivateLinkConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link#id \| DataHcpPrivateLink#id}. |
 | <code><a href="#@cdktn/provider-hcp.dataHcpPrivateLink.DataHcpPrivateLinkConfig.property.projectId">projectId</a></code> | <code>java.lang.String</code> | The ID of the HCP project where the private link is located. |
 | <code><a href="#@cdktn/provider-hcp.dataHcpPrivateLink.DataHcpPrivateLinkConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-hcp.dataHcpPrivateLink.DataHcpPrivateLinkTimeouts">DataHcpPrivateLinkTimeouts</a></code> | timeouts block. |
 
@@ -1095,7 +1097,7 @@ public java.lang.String getHvnId();
 
 The ID of the HVN associated with the private link.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link#hvn_id DataHcpPrivateLink#hvn_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link#hvn_id | DataHcpPrivateLink#hvn_id}
 
 ---
 
@@ -1109,7 +1111,7 @@ public java.lang.String getPrivateLinkId();
 
 The ID of the private link.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link#private_link_id DataHcpPrivateLink#private_link_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link#private_link_id | DataHcpPrivateLink#private_link_id}
 
 ---
 
@@ -1121,7 +1123,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link#id DataHcpPrivateLink#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link#id | DataHcpPrivateLink#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1140,7 +1142,7 @@ The ID of the HCP project where the private link is located.
 
 If not specified, the project configured in the provider is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link#project_id DataHcpPrivateLink#project_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link#project_id | DataHcpPrivateLink#project_id}
 
 ---
 
@@ -1154,7 +1156,7 @@ public DataHcpPrivateLinkTimeouts getTimeouts();
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link#timeouts DataHcpPrivateLink#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link#timeouts | DataHcpPrivateLink#timeouts}
 
 ---
 
@@ -1174,7 +1176,7 @@ DataHcpPrivateLinkTimeouts.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-hcp.dataHcpPrivateLink.DataHcpPrivateLinkTimeouts.property.default">default</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link#default DataHcpPrivateLink#default}. |
+| <code><a href="#@cdktn/provider-hcp.dataHcpPrivateLink.DataHcpPrivateLinkTimeouts.property.default">default</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link#default \| DataHcpPrivateLink#default}. |
 
 ---
 
@@ -1186,13 +1188,15 @@ public java.lang.String getDefault();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link#default DataHcpPrivateLink#default}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/hcp/0.115.0/docs/data-sources/private_link#default | DataHcpPrivateLink#default}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataHcpPrivateLinkTimeoutsOutputReference <a name="DataHcpPrivateLinkTimeoutsOutputReference" id="@cdktn/provider-hcp.dataHcpPrivateLink.DataHcpPrivateLinkTimeoutsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-hcp.dataHcpPrivateLink.DataHcpPrivateLinkTimeoutsOutputReference.Initializer"></a>
 
